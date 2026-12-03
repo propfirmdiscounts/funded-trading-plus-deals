@@ -26,7 +26,7 @@ As of December 2026, the verified Funded Trading Plus discount code is PFD — 2
 ## Latest Funded Trading Plus deal: 40% Off Instant Funding Extended for Cyber Monday
 
 - Published: 2026-11-30
-- Offer ends: 2026-12-01
+- Offer ends: 2026-12-01 (ended)
 - Offer: 40% off
 - Event: Cyber Monday
 - Scope: Instant Funding Accounts, Every Account Size
@@ -45,7 +45,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Trading Plus deal?**
 
-**40% Off Instant Funding Extended for Cyber Monday** — published 2026-11-30. Offer ends: 2026-12-01. The offer is 40% off.
+**40% Off Instant Funding Extended for Cyber Monday** — published 2026-11-30. Offer ends: 2026-12-01 (ended). The offer is 40% off.
 
 ---
 
@@ -57,7 +57,7 @@ Total deals tracked: **68**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding Extended for Cyber Monday | 40% off | 2026-12-01 | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/) |
+| 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding Extended for Cyber Monday | 40% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/) |
 | 2026-11-24 | Funded Trading Plus: 40% Off Every Instant Funding Size | 40% off | 2026-11-25 (ended) | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-40-off-instant-funding/) |
 | 2026-11-22 | Funded Trading Plus: 35% Off $25K-$50K Accounts | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k-2/) |
 | 2026-11-21 | Funded Trading Plus: 35% Off $25K-$50K Accounts | 35% off | Limited time | Black Friday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-black-friday-35-off-25k-50k/) |
@@ -66,7 +66,7 @@ Total deals tracked: **68**
 | 2026-11-18 | Funded Trading Plus: Flash Sale: 32.5% Off | 32.5% off | Limited time | Flash Sale | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-flash-sale-32-5-off/) |
 | 2026-11-13 | Funded Trading Plus: 25% Off Plus Free Add-On | 25% off | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-25-off-free-profit-split-addon/) |
 | 2026-11-04 | Funded Trading Plus: 35% Off All Accounts - Ends 9 November | 35% off | 2026-11-09 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-all-accounts/) |
-| 2026-11-02 | Funded Trading Plus: $4 activation account in November | Only $4 | Limited time | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/) |
+| 2026-11-02 | Funded Trading Plus: $4 activation account in November | Only $4 | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-4-dollar-activation-account/) |
 | 2026-11-02 | Funded Trading Plus: 45% off Instant Funding programs | 45% off | 2026-11-03 (ended) | Halloween | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-45-off-instant-funding/) |
 | 2026-10-14 | Funded Trading Plus: 35% Off All Evaluation Programs Flash Sale | 35% off | 2026-10-16 (ended) | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-all-programs/) |
 | 2026-09-28 | Funded Trading Plus: 20% Off Evaluation Fee & Increased Drawdown Limit | 20% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-2-step-drawdown-discount/) |
