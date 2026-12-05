@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13603,
+    "title": "35% Off Prop Firm Programmes At Checkout",
+    "offer_type": "coupon",
+    "discount_value": "35%",
+    "scope": [
+      "Ft+ Programmes - Excludes Pass Now, Pay Later"
+    ],
+    "date_published": "2026-12-04",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-04",
+    "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/",
+    "prop_firm": "Funded Trading Plus",
+    "prop_firm_slug": "funded-trading-plus",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-trading-plus/"
+  },
+  {
     "deal_id": 13541,
     "title": "40% Off Instant Funding Extended for Cyber Monday",
     "offer_type": "coupon",
@@ -128,7 +148,7 @@
       "All Accounts (Excl. Activation Accounts)"
     ],
     "date_published": "2026-11-18",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": "Flash Sale",
     "last_verified": "2026-11-18",
     "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-flash-sale-32-5-off/",
@@ -148,7 +168,7 @@
       "Instant Funding, 1 Step Express"
     ],
     "date_published": "2026-11-13",
-    "date_exp": "Limited time",
+    "date_exp": "Ended",
     "event": null,
     "last_verified": "2026-11-13",
     "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-25-off-free-profit-split-addon/",
