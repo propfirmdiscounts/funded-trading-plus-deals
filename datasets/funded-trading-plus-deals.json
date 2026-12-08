@@ -1,5 +1,25 @@
 [
   {
+    "deal_id": 13649,
+    "title": "Instant Funding Accounts at 37.5% Off",
+    "offer_type": "coupon",
+    "discount_value": "37.5%",
+    "scope": [
+      "Instant Funding Accounts"
+    ],
+    "date_published": "2026-12-07",
+    "date_exp": "Limited time",
+    "event": null,
+    "last_verified": "2026-12-07",
+    "post_url": "https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/",
+    "prop_firm": "Funded Trading Plus",
+    "prop_firm_slug": "funded-trading-plus",
+    "standing_code": "PFD",
+    "standing_discount": "20%",
+    "activation_link": "https://propfirmdiscount.com/go/fundedtradingplus",
+    "firm_page_url": "https://propfirmdiscount.com/prop-firm/funded-trading-plus/"
+  },
+  {
     "deal_id": 13603,
     "title": "35% Off Prop Firm Programmes At Checkout",
     "offer_type": "coupon",
