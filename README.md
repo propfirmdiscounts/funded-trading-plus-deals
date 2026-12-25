@@ -26,7 +26,7 @@ As of December 2026, the verified Funded Trading Plus discount code is PFD — 2
 ## Latest Funded Trading Plus deal: 40% Off All Accounts This Christmas
 
 - Published: 2026-12-17
-- Offer ends: Limited time
+- Offer ends: Ended
 - Offer: 40% off
 - Event: Christmas
 - Scope: All Accounts Except Pass Now, Pay Later, Instant Funding And Challenge Programmes
@@ -45,7 +45,7 @@ No. It is a standing code — there is no start date and no end date. Promotiona
 
 **How much is the current Funded Trading Plus deal?**
 
-**40% Off All Accounts This Christmas** — published 2026-12-17. Offer ends: Limited time. The offer is 40% off.
+**40% Off All Accounts This Christmas** — published 2026-12-17. Offer ends: Ended. The offer is 40% off.
 
 ---
 
@@ -57,7 +57,7 @@ Total deals tracked: **71**
 
 | Deal Date | Title | Discount | Expires | Event | Deal Link |
 |---|---|---|---|---|---|
-| 2026-12-17 | Funded Trading Plus: 40% Off All Accounts This Christmas | 40% off | Limited time | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/) |
+| 2026-12-17 | Funded Trading Plus: 40% Off All Accounts This Christmas | 40% off | Ended | Christmas | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-festive-flash-sale/) |
 | 2026-12-07 | Funded Trading Plus: Instant Funding Accounts at 37.5% Off | 37.5% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-37-5-off-instant-funding/) |
 | 2026-12-04 | Funded Trading Plus: 35% Off Prop Firm Programmes At Checkout | 35% off | Ended | — | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-35-off-ft-programmes/) |
 | 2026-11-30 | Funded Trading Plus: 40% Off Instant Funding Extended for Cyber Monday | 40% off | 2026-12-01 (ended) | Cyber Monday | [View Deal](https://propfirmdiscount.com/deals/funded-trading-plus/funded-trading-plus-40-off-instant-funding-cyber-monday/) |
